@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/bg_cyber_grid"
+    android:gravity="center"
+    android:padding="32dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Resources"
+        android:textColor="@color/white"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="48dp" />
+
+    <!-- Button 1 -->
+    <Button
+        android:id="@+id/btnSafetyTips"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="Safety Tips &amp; Smart Features"
+        android:textColor="@color/white"
+        android:textSize="16sp"
+        android:textAllCaps="false"
+        style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+        app:strokeColor="@color/neon_cyan"
+        app:strokeWidth="2dp"
+        app:cornerRadius="30dp"
+        android:backgroundTint="#10FFFFFF"
+        android:layout_marginBottom="24dp" />
+
+    <!-- Button 2 -->
+    <Button
+        android:id="@+id/btnSelfDefense"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="Self-Defense Training"
+        android:textColor="@color/white"
+        android:textSize="16sp"
+        android:textAllCaps="false"
+        style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+        app:strokeColor="@color/neon_cyan"
+        app:strokeWidth="2dp"
+        app:cornerRadius="30dp"
+        android:backgroundTint="#10FFFFFF"
+        android:layout_marginBottom="24dp" />
+
+    <!-- Button 3 -->
+    <Button
+        android:id="@+id/btnLaws"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="Women Protection Laws (India)"
+        android:textColor="@color/white"
+        android:textSize="16sp"
+        android:textAllCaps="false"
+        style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+        app:strokeColor="@color/neon_cyan"
+        app:strokeWidth="2dp"
+        app:cornerRadius="30dp"
+        android:backgroundTint="#10FFFFFF"
+        android:layout_marginBottom="24dp" />
+
+    <!-- Button 4 -->
+    <Button
+        android:id="@+id/btnHelplines"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="Emergency Helplines (India)"
+        android:textColor="@color/white"
+        android:textSize="16sp"
+        android:textAllCaps="false"
+        style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+        app:strokeColor="@color/neon_cyan"
+        app:strokeWidth="2dp"
+        app:cornerRadius="30dp"
+        android:backgroundTint="#10FFFFFF" />
+
+</LinearLayout>

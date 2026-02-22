@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base application theme. -->
+    <style name="Theme.SafeHerAI" parent="Theme.Material3.Dark.NoActionBar">
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorOnPrimary">@color/onPrimary</item>
+        <item name="colorPrimaryContainer">@color/primaryContainer</item>
+        <item name="colorOnPrimaryContainer">@color/onPrimaryContainer</item>
+        <!-- Secondary brand color. -->
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="colorOnSecondary">@color/onSecondary</item>
+        <item name="colorSecondaryContainer">@color/secondaryContainer</item>
+        <item name="colorOnSecondaryContainer">@color/onSecondaryContainer</item>
+        <!-- Tertiary brand color. -->
+        <item name="colorTertiary">@color/tertiary</item>
+        <item name="colorOnTertiary">@color/onTertiary</item>
+
+        <!-- ADDED: colorAccent for older dependencies -->
+        <item name="colorAccent">@color/tertiary</item>
+
+        <!-- Other colors -->
+        <item name="android:colorBackground">@color/background</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorError">@color/error</item>
+        <item name="colorOnError">@color/onError</item>
+        <item name="colorOnBackground">@color/onBackground</item>
+        <item name="colorOnSurface">@color/onSurface</item>
+        <item name="colorSurfaceVariant">@color/surfaceVariant</item>
+        <item name="colorOnSurfaceVariant">@color/onSurfaceVariant</item>
+        <item name="colorOutline">@color/outline</item>
+        <item name="android:windowActivityTransitions">true</item>
+        <item name="android:activityOpenEnterAnimation">@android:anim/fade_in</item>
+        <item name="android:activityOpenExitAnimation">@android:anim/fade_out</item>
+        <item name="android:activityCloseEnterAnimation">@android:anim/fade_in</item>
+        <item name="android:activityCloseExitAnimation">@android:anim/fade_out</item>
+
+        <!-- System Bars -->
+        <item name="android:statusBarColor">#000000</item>
+        <item name="android:navigationBarColor">#000000</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+
+    <style name="QuickActionCard" parent="Widget.MaterialComponents.CardView">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">140dp</item>
+        <item name="android:layout_margin">8dp</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="cardBackgroundColor">@android:color/transparent</item> <!-- Transparent to let
+        drawable show -->
+        <item name="android:background">@drawable/bg_hologlass</item> <!-- Set via background if
+        CardView allows, actually CardView uses background prop differently. Correct way is
+        cardBackgroundColor transparent + inner layout background OR simple card background if
+        supported. For MaterialCardView, we use app:cardBackgroundColor but complex drawables are
+        handled better by inner views or simple tints. Let's try setting background on the inner
+        layout in layout xml OR here if supported. Wait, CardView background is color only usually.
+        Best practice: Make CardView transparent and apply drawable to child Linear Layout. BUT, to
+        be fast, I will set cardBackgroundColor to transparent and rely on the USER LAYOUT which I
+        will check next. -->
+        <item name="cardCornerRadius">24dp</item>
+        <item name="cardElevation">0dp</item>
+        <item name="strokeColor">@color/neon_cyan</item>
+        <item name="strokeWidth">1dp</item>
+    </style>
+
+    <!-- Global HUD Button Style -->
+    <style name="Widget.SafeHer.Button.HUD" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="strokeColor">@color/neon_cyan</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="cornerRadius">50dp</item> <!-- Pill Shape -->
+        <item name="android:textColor">@color/white</item>
+        <item name="backgroundTint">#00000000</item> <!-- Transparent -->
+        <item name="rippleColor">@color/neon_cyan</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+
+    <!-- Global Digital Input Style -->
+    <style name="Widget.SafeHer.EditText.HUD" parent="Widget.AppCompat.EditText">
+        <item name="android:background">@drawable/bg_neon_card</item>
+        <item name="android:backgroundTint">#10FFFFFF</item>
+        <item name="android:padding">12dp</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textColorHint">#80B0C4DE</item>
+        <item name="android:fontFamily">monospace</item>
+    </style>
+</resources>

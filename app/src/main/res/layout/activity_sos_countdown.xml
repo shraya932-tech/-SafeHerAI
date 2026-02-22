@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000"
+    android:gravity="center"
+    android:padding="24dp"
+    tools:context=".ui.SosCountdownActivity">
+
+    <!-- Pulsing Background Ring Effect would be in code or multiple views, 
+         for now maintaining clean high contrast dark UI -->
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:src="@drawable/bg_cyber_grid"
+        android:alpha="0.3"
+        android:scaleType="centerCrop" />
+
+    <TextView
+        android:id="@+id/tvSosTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="60dp"
+        android:text="EMERGENCY PROTOCOL"
+        android:textColor="@color/neon_red"
+        android:textSize="20sp"
+        android:letterSpacing="0.2"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tvStatus"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tvSosTitle"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="8dp"
+        android:text="ACTIVATING IN..."
+        android:textColor="@color/white"
+        android:textSize="14sp"
+        android:alpha="0.7" />
+
+    <!-- Massive Countdown Timer -->
+    <TextView
+        android:id="@+id/countdownText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:fontFamily="sans-serif-black"
+        android:textColor="@color/neon_red"
+        android:textSize="140sp"
+        android:shadowColor="@color/neon_red"
+        android:shadowDx="0"
+        android:shadowDy="0"
+        android:shadowRadius="20"
+        tools:text="5" />
+
+    <TextView
+        android:id="@+id/tvSosInfo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/countdownText"
+        android:layout_marginTop="32dp"
+        android:gravity="center"
+        android:text="ALERTING EMERGENCY CONTACTS\nRECORDING AUDIO &amp; VIDEO"
+        android:textColor="@color/white"
+        android:textStyle="bold"
+        android:textSize="16sp" />
+
+    <TextView
+        android:id="@+id/tvLawInfo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tvSosInfo"
+        android:layout_marginTop="16dp"
+        android:gravity="center"
+        android:text="EVIDENCE SECURED ON CLOUD"
+        android:textColor="@color/neon_cyan"
+        android:textSize="12sp"
+        android:letterSpacing="0.1" />
+
+    <Button
+        android:id="@+id/btnCancelSos"
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="32dp"
+        android:text="CANCEL ALERT"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        android:backgroundTint="@color/white"
+        app:cornerRadius="32dp" />
+
+</RelativeLayout>

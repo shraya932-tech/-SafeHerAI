@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SafeHerAI</string>
+    <string name="app_title">SafeHer Guardian</string>
+    <string name="greeting_evening">System Active</string> <!-- More techy greeting -->
+
+    <!-- Main Dashboard -->
+    <string name="sos_label">SOS</string>
+    <string name="tap_for_help">TAP FOR HELP</string>
+    <string name="silent_sos">Silent Mode</string>
+
+    <!-- Grid Labels -->
+    <string name="label_escape">Escape</string>
+    <string name="label_protection">Protection</string>
+    <string name="label_awareness">Awareness</string>
+    <string name="label_setup">Setup</string>
+
+    <!-- Activity Titles -->
+    <string name="title_escape">Instant Escape</string>
+    <string name="title_protection">Auto Protection</string>
+    <string name="title_awareness">Community Awareness</string>
+    <string name="title_setup">Security Setup</string>
+
+    <!-- Features -->
+    <string name="action_fake_call">Fake Call</string>
+    <string name="action_siren">Panic Siren</string>
+    <string name="action_nearby_help">Nearby Help</string>
+    <string name="action_contacts">Emergency Contacts</string>
+
+    <string name="active_safeguards">Active Safeguards</string>
+    <string name="shake_detection">Shake Detection</string>
+    <string name="shake_desc">Shake phone to alert</string>
+    <string name="power_button_sos">Power Button SOS</string>
+    <string name="power_desc">Press power 3x to alert</string>
+    <string name="voice_activation">Voice Activation</string>
+    <string name="voice_desc">Say "Help" to alert</string>
+
+    <string name="btn_check_unsafe_zones">Unsafe Zones Map</string>
+    <string name="btn_report_incident">Report Incident</string>
+    <string name="btn_safety_resources">Safety Resources</string>
+    <string name="btn_educational_resources">Educational Resources</string>
+
+    <string name="medical_profile">Medical Profile</string>
+    <string name="btn_manage_pin">Manage PIN</string>
+    <string name="btn_evidence_vault">Evidence Vault</string>
+
+    <string name="safety_timer">Safety Timer</string>
+
+    <!-- Legacy/Other Strings -->
+    <string name="my_profile">My Profile</string>
+    <string name="action_report_incident">Report\nIncident</string>
+    <string name="btn_emergency_contacts">Emergency Contacts</string>
+    <string name="timer_start">00:00</string>
+    <string name="siren_stop">STOP SIREN</string>
+    <string name="siren_start">START SIREN</string>
+    <string name="sos_sent">SOS SENT!</string>
+    <string name="siren_icon">Siren Icon</string>
+    <string name="sos_active_location_shared_evidence_recording">SOS ACTIVE - LOCATION SHARED &amp;
+        EVIDENCE RECORDING</string>
+    <string name="identify_the_incident_to_see_legal_rights">Identify the Incident to See Legal
+        Rights.</string>
+    <string name="stalking">Stalking</string>
+    <string name="harassment">Harassment</string>
+    <string name="domestic_violence">Domestic Violence</string>
+    <string name="cyber_bullying">Cyber Bullying</string>
+    <string name="i_am_safe">I AM SAFE</string>
+    <string name="logout">LOGOUT</string>
+    <string name="law_title_format">%1$s: %2$s</string>
+</resources>

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Cyberpunk Neon Palette -->
+    <color name="neon_cyan">#00FFFF</color>
+    <color name="electric_blue">#7DF9FF</color>
+    <color name="neon_red">#FF3131</color>
+    <color name="neon_orange">#FF9900</color>
+    <color name="neon_teal">#008080</color>
+    <color name="neon_purple">#BC13FE</color>
+    <color name="muted_blue">#4A90E2</color>
+    <color name="dark_blue">#000080</color> <!-- Added for legacy compatibility -->
+    <color name="neon_blue">#0080FF</color>
+    <color name="neon_green">#39FF14</color>
+    <color name="gray_text">#B0B0B0</color>
+
+    <!-- Backgrounds -->
+    <color name="background_dark">#020205</color> <!-- Deepest Blue/Black -->
+    <color name="card_bg_dark">#050510</color>
+    <color name="card_bg_glass">#10FFFFFF</color> <!-- Faint white for glass surface -->
+    <color name="grid_line_color">#1A1A3D</color>
+
+    <color name="glass_gradient_start">#15FFFFFF</color>
+    <color name="glass_gradient_end">#05FFFFFF</color>
+    <color name="glass_border">#8000FFFF</color> <!-- Neon Cyan/Blue Transparent -->
+    <color name="glow_cyan">#4000FFFF</color> <!-- Soft Cyan Glow -->
+
+    <color name="glassmorphism">#20FFFFFF</color> <!-- Reduced opacity for subtle glass -->
+
+    <!-- Standard Colors -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="primary">#00FFFF</color> <!-- Cyan as primary -->
+    <color name="onPrimary">#000000</color>
+    <color name="primaryContainer">#004D4D</color>
+    <color name="onPrimaryContainer">#FFFFFF</color>
+    <color name="secondary">#FF3131</color>
+    <color name="onSecondary">#FFFFFF</color>
+
+    <!-- Missing Material 3 Tokens Required for Build -->
+    <color name="secondaryContainer">#3E0000</color>
+    <color name="onSecondaryContainer">#FFDAD6</color>
+    <color name="tertiary">#BC13FE</color>
+    <color name="onTertiary">#FFFFFF</color>
+    <color name="tertiaryContainer">#3E0050</color>
+    <color name="onTertiaryContainer">#F3DAFF</color>
+    <color name="background">#050510</color>
+    <color name="onBackground">#FFFFFF</color>
+    <color name="surface">#050510</color>
+    <color name="onSurface">#FFFFFF</color>
+    <color name="surfaceVariant">#1E1E30</color>
+    <color name="onSurfaceVariant">#B0B0C0</color>
+    <color name="outline">#4A90E2</color>
+    <color name="outlineVariant">#1A1A3D</color>
+    <color name="inverseSurface">#E6E1E5</color>
+    <color name="inverseOnSurface">#313033</color>
+    <color name="inversePrimary">#006874</color>
+
+    <color name="error">#FF3131</color>
+    <color name="onError">#000000</color>
+    <color name="errorContainer">#93000A</color>
+    <color name="onErrorContainer">#FFDAD6</color>
+
+    <color name="sos_gradient_start">#FF0000</color>
+    <color name="sos_gradient_end">#FF5500</color>
+</resources>

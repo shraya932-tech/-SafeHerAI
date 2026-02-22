@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Bottom Layer: The original grid vector -->
+    <item android:drawable="@drawable/bg_cyber_grid_vector" />
+
+    <!-- Top Layer: The scanline texture -->
+    <item android:drawable="@drawable/bg_scanlines" />
+</layer-list>

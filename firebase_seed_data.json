@@ -1,0 +1,152 @@
+{
+  "seed_incident_0": {
+    "id": "seed_incident_0",
+    "latitude": 13.0425,
+    "longitude": 77.6180,
+    "locationName": "Hebbal, Bangalore (Center)",
+    "type": "Unsafe Area",
+    "severity": 5,
+    "description": "Center of unsafe zone test",
+    "timestamp": 1702480000000
+  },
+  "seed_incident_1": {
+    "id": "seed_incident_1",
+    "latitude": 13.0435,
+    "longitude": 77.6190,
+    "locationName": "Near Bethel AG",
+    "type": "Theft",
+    "severity": 4,
+    "description": "Phone snatching",
+    "timestamp": 1702480100000
+  },
+  "seed_incident_2": {
+    "id": "seed_incident_2",
+    "latitude": 13.0415,
+    "longitude": 77.6170,
+    "locationName": "Hebbal Flyover",
+    "type": "Harassment",
+    "severity": 4,
+    "description": "Verbal harassment reported",
+    "timestamp": 1702480200000
+  },
+  "seed_incident_3": {
+    "id": "seed_incident_3",
+    "latitude": 13.0450,
+    "longitude": 77.6200,
+    "locationName": "Ring Road",
+    "type": "Poor Lighting",
+    "severity": 3,
+    "description": "Street lights broken",
+    "timestamp": 1702480300000
+  },
+  "seed_incident_4": {
+    "id": "seed_incident_4",
+    "latitude": 13.0400,
+    "longitude": 77.6150,
+    "locationName": "Service Road",
+    "type": "Unsafe Area",
+    "severity": 5,
+    "description": "Very dark and deserted",
+    "timestamp": 1702480400000
+  },
+  "seed_incident_5": {
+    "id": "seed_incident_5",
+    "latitude": 13.0460,
+    "longitude": 77.6160,
+    "locationName": "Near Hennur Cross",
+    "type": "Theft",
+    "severity": 4,
+    "description": "Chain snatching incident",
+    "timestamp": 1702480500000
+  },
+  "seed_incident_6": {
+    "id": "seed_incident_6",
+    "latitude": 13.0390,
+    "longitude": 77.6140,
+    "locationName": "Nagavara",
+    "type": "Harassment",
+    "severity": 3,
+    "description": "Followed by stranger",
+    "timestamp": 1702480600000
+  },
+  "seed_incident_7": {
+    "id": "seed_incident_7",
+    "latitude": 13.0440,
+    "longitude": 77.6210,
+    "locationName": "Manyata Tech Park Area",
+    "type": "Suspicious Activity",
+    "severity": 3,
+    "description": "Loitering group",
+    "timestamp": 1702480700000
+  },
+  "seed_incident_8": {
+    "id": "seed_incident_8",
+    "latitude": 13.0410,
+    "longitude": 77.6130,
+    "locationName": "Esteem Mall area",
+    "type": "Unsafe Area",
+    "severity": 4,
+    "description": "Isolated spot",
+    "timestamp": 1702480800000
+  },
+  "seed_incident_9": {
+    "id": "seed_incident_9",
+    "latitude": 13.0380,
+    "longitude": 77.6190,
+    "locationName": "Lumbini Gardens",
+    "type": "Poor Lighting",
+    "severity": 3,
+    "description": "Dark path",
+    "timestamp": 1702480900000
+  },
+  "seed_incident_10": {
+    "id": "seed_incident_10",
+    "latitude": 13.0500,
+    "longitude": 77.6180,
+    "locationName": "Kempapura",
+    "type": "Theft",
+    "severity": 5,
+    "description": "Vehicle theft",
+    "timestamp": 1702481000000
+  },
+  "seed_incident_11": {
+    "id": "seed_incident_11",
+    "latitude": 13.0350,
+    "longitude": 77.6180,
+    "locationName": "Veerannapalya",
+    "type": "Harassment",
+    "severity": 4,
+    "description": "Catcalling reported",
+    "timestamp": 1702481100000
+  },
+  "seed_incident_12": {
+    "id": "seed_incident_12",
+    "latitude": 13.0425,
+    "longitude": 77.6100,
+    "locationName": "Bhoopasandra",
+    "type": "Unsafe Area",
+    "severity": 3,
+    "description": "Feels unsafe at night",
+    "timestamp": 1702481200000
+  },
+  "seed_incident_13": {
+    "id": "seed_incident_13",
+    "latitude": 13.0425,
+    "longitude": 77.6250,
+    "locationName": "HBR Layout",
+    "type": "Theft",
+    "severity": 5,
+    "description": "House break-in",
+    "timestamp": 1702481300000
+  },
+   "seed_incident_14": {
+    "id": "seed_incident_14",
+    "latitude": 13.0480,
+    "longitude": 77.6120,
+    "locationName": "Kodigehalli",
+    "type": "Suspicious Activity",
+    "severity": 3,
+    "description": "Suspicious van parked",
+    "timestamp": 1702481400000
+  }
+}

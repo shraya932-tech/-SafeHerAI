@@ -1,0 +1,151 @@
+{
+  "meta": {
+    "country": "India",
+    "last_verified": "2025",
+    "offline_supported": true
+  },
+
+  "sos_contexts": {
+
+    "Physical Assault": [
+      {
+        "law_id": "IPC_354",
+        "section": "IPC Section 354",
+        "title": "Assault to outrage modesty of a woman",
+        "description": "Use of criminal force or assault against a woman with intent to outrage her modesty.",
+        "police_duty": [
+          "FIR must be registered immediately",
+          "Cognizable offence",
+          "Woman police officer must be provided"
+        ],
+        "what_to_say": "I am invoking IPC Section 354. This is a cognizable offence. Please register my FIR immediately.",
+        "severity": "High"
+      },
+      {
+        "law_id": "IPC_323",
+        "section": "IPC Section 323",
+        "title": "Voluntarily causing hurt",
+        "description": "Causing physical injury intentionally.",
+        "police_duty": [
+          "Medical examination to be arranged",
+          "FIR registration required"
+        ],
+        "what_to_say": "I have suffered physical injury. IPC Section 323 applies.",
+        "severity": "Medium"
+      }
+    ],
+
+    "Sexual Harassment": [
+      {
+        "law_id": "IPC_354A",
+        "section": "IPC Section 354A",
+        "title": "Sexual harassment",
+        "description": "Unwanted physical contact, sexual advances, demands for sexual favors, or sexual remarks.",
+        "police_duty": [
+          "Immediate FIR",
+          "No compromise or mediation allowed"
+        ],
+        "what_to_say": "This is sexual harassment under IPC Section 354A. Please take immediate action.",
+        "severity": "High"
+      },
+      {
+        "law_id": "IPC_509",
+        "section": "IPC Section 509",
+        "title": "Insulting the modesty of a woman",
+        "description": "Words, gestures, or acts intended to insult a woman’s modesty.",
+        "police_duty": [
+          "Complaint must be recorded",
+          "Verbal harassment is punishable"
+        ],
+        "what_to_say": "I am being verbally harassed. IPC Section 509 applies.",
+        "severity": "Medium"
+      }
+    ],
+
+    "Stalking": [
+      {
+        "law_id": "IPC_354D",
+        "section": "IPC Section 354D",
+        "title": "Stalking",
+        "description": "Repeated following, contacting, or monitoring a woman physically or digitally.",
+        "police_duty": [
+          "Immediate FIR for repeated behaviour",
+          "Digital evidence must be accepted"
+        ],
+        "what_to_say": "I am being stalked repeatedly. IPC Section 354D applies.",
+        "severity": "High"
+      }
+    ],
+
+    "Domestic Violence": [
+      {
+        "law_id": "DV_ACT_2005",
+        "section": "Protection of Women from Domestic Violence Act, 2005",
+        "title": "Protection from domestic abuse",
+        "description": "Covers physical, emotional, sexual, verbal, and economic abuse by family members.",
+        "police_duty": [
+          "Protection order assistance",
+          "Cannot force compromise"
+        ],
+        "what_to_say": "I am seeking protection under the Domestic Violence Act, 2005.",
+        "severity": "High"
+      }
+    ],
+
+    "Workplace Harassment": [
+      {
+        "law_id": "POSH_2013",
+        "section": "POSH Act, 2013",
+        "title": "Sexual harassment at workplace",
+        "description": "Sexual harassment at any workplace including offices, institutions, or field work.",
+        "police_duty": [
+          "Internal Complaints Committee must be involved",
+          "Employer legally responsible"
+        ],
+        "what_to_say": "This is a POSH Act violation. I want the ICC complaint initiated.",
+        "severity": "High"
+      }
+    ],
+
+    "Online Harassment": [
+      {
+        "law_id": "IT_ACT_67",
+        "section": "IT Act Section 67",
+        "title": "Publishing or transmitting obscene content",
+        "description": "Online abuse, obscene images, videos, or messages.",
+        "police_duty": [
+          "Cyber crime complaint mandatory",
+          "Digital evidence must be preserved"
+        ],
+        "what_to_say": "This is cyber harassment under IT Act Section 67.",
+        "severity": "High"
+      },
+      {
+        "law_id": "IPC_354D_CYBER",
+        "section": "IPC Section 354D",
+        "title": "Cyber stalking",
+        "description": "Monitoring or contacting a woman online repeatedly.",
+        "police_duty": [
+          "Cyber cell involvement required"
+        ],
+        "what_to_say": "I am facing cyber stalking under IPC Section 354D.",
+        "severity": "High"
+      }
+    ],
+
+    "Emergency_Unknown": [
+      {
+        "law_id": "CRPC_154",
+        "section": "CrPC Section 154",
+        "title": "Mandatory FIR registration",
+        "description": "Police cannot refuse to register FIR for cognizable offences.",
+        "police_duty": [
+          "FIR must be registered",
+          "Zero FIR applicable"
+        ],
+        "what_to_say": "You are legally bound to register my FIR under CrPC Section 154.",
+        "severity": "Critical"
+      }
+    ]
+  }
+}

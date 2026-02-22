@@ -1,0 +1,383 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="@drawable/bg_cyber_grid">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- HEADER -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Medical &amp; Emergency Profile"
+            android:textColor="@color/white"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:layout_marginTop="16dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Information shared automatically during SOS alerts"
+            android:textColor="@color/muted_blue"
+            android:textSize="14sp"
+            android:layout_marginBottom="24dp" />
+
+        <!-- PRIMARY CARD (Read Only / Editable) -->
+        <androidx.cardview.widget.CardView
+            android:id="@+id/cardPrimary"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="16dp"
+            app:cardBackgroundColor="@color/card_bg_glass"
+            app:cardElevation="0dp"
+            app:strokeColor="@color/neon_cyan"
+            app:strokeWidth="1dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="24dp">
+
+                <LinearLayout
+                    android:id="@+id/layoutFormContent"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <!-- Full Name -->
+                    <TextView
+                        android:text="Full Name"
+                        style="@style/DashboardCardText"
+                        android:textColor="@color/muted_blue"
+                        android:textSize="12sp" />
+                    <EditText
+                        android:id="@+id/etName"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@android:color/transparent"
+                        android:textColor="@color/white"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:paddingTop="4dp"
+                        android:paddingBottom="12dp"
+                        android:inputType="textPersonName"
+                        android:enabled="false"
+                        android:hint="Not specified"
+                        android:textColorHint="#50FFFFFF" />
+
+                    <View android:background="@color/grid_line_color"
+                        android:layout_width="match_parent" android:layout_height="1dp"
+                        android:layout_marginBottom="12dp" />
+
+                    <!-- Blood Type -->
+                    <TextView
+                        android:text="Blood Type"
+                        style="@style/DashboardCardText"
+                        android:textColor="@color/muted_blue"
+                        android:textSize="12sp" />
+                    <EditText
+                        android:id="@+id/etBlood"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@android:color/transparent"
+                        android:textColor="@color/white"
+                        android:textSize="16sp"
+                        android:paddingTop="4dp"
+                        android:paddingBottom="12dp"
+                        android:inputType="textCapCharacters"
+                        android:enabled="false"
+                        android:hint="Not specified"
+                        android:textColorHint="#50FFFFFF" />
+
+                    <View android:background="@color/grid_line_color"
+                        android:layout_width="match_parent" android:layout_height="1dp"
+                        android:layout_marginBottom="12dp" />
+
+                    <!-- Conditions -->
+                    <TextView
+                        android:text="Medical Conditions"
+                        style="@style/DashboardCardText"
+                        android:textColor="@color/muted_blue"
+                        android:textSize="12sp" />
+                    <EditText
+                        android:id="@+id/etConditions"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@android:color/transparent"
+                        android:textColor="@color/white"
+                        android:textSize="16sp"
+                        android:paddingTop="4dp"
+                        android:paddingBottom="12dp"
+                        android:inputType="textMultiLine"
+                        android:enabled="false"
+                        android:hint="Not specified"
+                        android:textColorHint="#50FFFFFF" />
+
+                    <View android:background="@color/grid_line_color"
+                        android:layout_width="match_parent" android:layout_height="1dp"
+                        android:layout_marginBottom="12dp" />
+
+                    <!-- Allergies -->
+                    <TextView
+                        android:text="Allergies"
+                        style="@style/DashboardCardText"
+                        android:textColor="@color/muted_blue"
+                        android:textSize="12sp" />
+                    <EditText
+                        android:id="@+id/etAllergies"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@android:color/transparent"
+                        android:textColor="@color/white"
+                        android:textSize="16sp"
+                        android:paddingTop="4dp"
+                        android:paddingBottom="12dp"
+                        android:inputType="textMultiLine"
+                        android:enabled="false"
+                        android:hint="Not specified"
+                        android:textColorHint="#50FFFFFF" />
+
+                    <View android:background="@color/grid_line_color"
+                        android:layout_width="match_parent" android:layout_height="1dp"
+                        android:layout_marginBottom="12dp" />
+
+                    <!-- Medications -->
+                    <TextView
+                        android:text="Current Medications"
+                        style="@style/DashboardCardText"
+                        android:textColor="@color/muted_blue"
+                        android:textSize="12sp" />
+                    <EditText
+                        android:id="@+id/etMeds"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@android:color/transparent"
+                        android:textColor="@color/white"
+                        android:textSize="16sp"
+                        android:paddingTop="4dp"
+                        android:paddingBottom="12dp"
+                        android:inputType="textMultiLine"
+                        android:enabled="false"
+                        android:hint="Not specified"
+                        android:textColorHint="#50FFFFFF" />
+
+                    <View android:background="@color/grid_line_color"
+                        android:layout_width="match_parent" android:layout_height="1dp"
+                        android:layout_marginBottom="12dp" />
+
+                    <!-- Doctor Name -->
+                    <TextView
+                        android:text="Primary Doctor's Name"
+                        style="@style/DashboardCardText"
+                        android:textColor="@color/muted_blue"
+                        android:textSize="12sp" />
+                    <EditText
+                        android:id="@+id/etDoctorName"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@android:color/transparent"
+                        android:textColor="@color/white"
+                        android:textSize="16sp"
+                        android:paddingTop="4dp"
+                        android:paddingBottom="12dp"
+                        android:inputType="textPersonName"
+                        android:enabled="false"
+                        android:hint="Not specified"
+                        android:textColorHint="#50FFFFFF" />
+
+                    <View android:background="@color/grid_line_color"
+                        android:layout_width="match_parent" android:layout_height="1dp"
+                        android:layout_marginBottom="12dp" />
+
+                    <!-- Doctor Contact -->
+                    <TextView
+                        android:text="Primary Doctor's Contact"
+                        style="@style/DashboardCardText"
+                        android:textColor="@color/muted_blue"
+                        android:textSize="12sp" />
+                    <EditText
+                        android:id="@+id/etDoctorContact"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="@android:color/transparent"
+                        android:textColor="@color/white"
+                        android:textSize="16sp"
+                        android:paddingTop="4dp"
+                        android:paddingBottom="12dp"
+                        android:inputType="phone"
+                        android:enabled="false"
+                        android:hint="Not specified"
+                        android:textColorHint="#50FFFFFF" />
+
+                    <!-- Saved Indicator -->
+                    <LinearLayout
+                        android:id="@+id/layoutSaved"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:layout_gravity="center"
+                        android:gravity="center"
+                        android:visibility="gone"
+                        android:layout_marginTop="8dp">
+                        <ImageView
+                            android:layout_width="16dp"
+                            android:layout_height="16dp"
+                            android:src="@drawable/ic_check"
+                            app:tint="@color/neon_cyan" />
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Profile Saved"
+                            android:textColor="@color/neon_cyan"
+                            android:textStyle="bold"
+                            android:layout_marginStart="8dp" />
+                    </LinearLayout>
+
+                </LinearLayout>
+
+                <!-- EDIT ACTION -->
+                <Button
+                    android:id="@+id/btnEdit"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:text="Edit Profile"
+                    android:textColor="@color/neon_cyan"
+                    android:textStyle="bold"
+                    android:backgroundTint="#00000000"
+                    app:strokeColor="@color/neon_cyan"
+                    app:strokeWidth="1dp"
+                    app:cornerRadius="25dp"
+                    android:layout_marginTop="24dp" />
+
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- SECONDARY CARD (Summary) -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Your Saved Medical Profile"
+            android:textColor="@color/muted_blue"
+            android:textSize="14sp"
+            android:layout_marginTop="32dp"
+            android:layout_marginBottom="8dp" />
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="12dp"
+            app:cardBackgroundColor="#80121225"
+            app:cardElevation="0dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="Full Name"
+                        android:textColor="@color/muted_blue"
+                        android:textSize="12sp" />
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="Blood Type"
+                        android:textColor="@color/muted_blue"
+                        android:textSize="12sp" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginTop="4dp">
+                    <TextView
+                        android:id="@+id/tvSummaryName"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="--"
+                        android:textColor="@color/white"
+                        android:textStyle="bold"
+                        android:textSize="14sp" />
+                    <TextView
+                        android:id="@+id/tvSummaryBlood"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="--"
+                        android:textColor="@color/white"
+                        android:textStyle="bold"
+                        android:textSize="14sp" />
+                </LinearLayout>
+
+                <View android:background="@color/grid_line_color"
+                    android:layout_width="match_parent" android:layout_height="1dp"
+                    android:layout_marginVertical="12dp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Allergies"
+                    android:textColor="@color/muted_blue"
+                    android:textSize="12sp" />
+                <TextView
+                    android:id="@+id/tvSummaryAllergies"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="--"
+                    android:textColor="@color/white"
+                    android:layout_marginTop="4dp" />
+
+                <View android:background="@color/grid_line_color"
+                    android:layout_width="match_parent" android:layout_height="1dp"
+                    android:layout_marginVertical="12dp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Medications"
+                    android:textColor="@color/muted_blue"
+                    android:textSize="12sp" />
+                <TextView
+                    android:id="@+id/tvSummaryMeds"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="--"
+                    android:textColor="@color/white"
+                    android:layout_marginTop="4dp" />
+
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- FOOTER -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="This information is shared only during SOS alerts"
+            android:textColor="@color/muted_blue"
+            android:textSize="12sp"
+            android:gravity="center"
+            android:alpha="0.7"
+            android:layout_marginTop="32dp" />
+
+    </LinearLayout>
+</ScrollView>

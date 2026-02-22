@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:background="@drawable/bg_neon_card"
+    android:backgroundTint="#151530"
+    android:padding="16dp"
+    android:layout_marginBottom="12dp"
+    android:gravity="center_vertical">
+
+    <!-- Icon -->
+    <ImageView
+        android:id="@+id/imgEvidenceType"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:src="@drawable/ic_alert"
+        app:tint="@color/neon_cyan"
+        android:background="@drawable/bg_neon_card"
+        android:backgroundTint="#2000FFFF"
+        android:padding="8dp"
+        android:layout_marginRight="16dp" />
+
+    <!-- Info -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tvDate"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="20251219_105211"
+            android:textColor="@color/white"
+            android:textStyle="bold"
+            android:textSize="16sp" />
+
+        <TextView
+            android:id="@+id/tvSize"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="6.4 MB - mp4"
+            android:textColor="@color/muted_blue"
+            android:textSize="12sp"
+            android:layout_marginTop="2dp" />
+
+        <TextView
+            android:id="@+id/tvLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Captured Evidence"
+            android:textColor="@color/neon_teal"
+            android:textSize="10sp"
+            android:layout_marginTop="4dp"
+            android:alpha="0.8" />
+
+    </LinearLayout>
+
+    <!-- Actions -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="end">
+
+        <!-- View/Share Button Wrapper -->
+        <FrameLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+
+            <Button
+                android:id="@+id/btnAction"
+                android:layout_width="wrap_content"
+                android:layout_height="36dp"
+                android:text="View"
+                android:textSize="12sp"
+                android:textColor="@color/black"
+                android:backgroundTint="@color/neon_cyan"
+                android:paddingLeft="16dp"
+                android:paddingRight="16dp"
+                android:enabled="false" />
+
+            <!-- Lock Overlay Icon -->
+            <ImageView
+                android:id="@+id/imgLock"
+                android:layout_width="16dp"
+                android:layout_height="16dp"
+                android:src="@drawable/ic_lock"
+                app:tint="@color/black"
+                android:layout_gravity="center_vertical|end"
+                android:layout_marginRight="8dp"
+                android:elevation="4dp" />
+        </FrameLayout>
+
+        <TextView
+            android:id="@+id/tvActionHint"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Requires PIN"
+            android:textSize="10sp"
+            android:textColor="@color/muted_blue"
+            android:layout_marginTop="4dp" />
+
+    </LinearLayout>
+
+</LinearLayout>

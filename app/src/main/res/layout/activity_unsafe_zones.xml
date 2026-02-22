@@ -1,0 +1,262 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/bg_cyber_grid">
+
+    <!-- Red Alert Overlay -->
+    <View
+        android:id="@+id/warningOverlay"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#66FF0000"
+        android:visibility="gone"
+        android:elevation="100dp" />
+
+    <!-- Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingTop="24dp"
+        android:paddingBottom="16dp"
+        android:gravity="center_horizontal">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="AI Unsafe Zone Prediction"
+            android:textColor="@color/white"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Real-time safety insights based on nearby reports and patterns"
+            android:textColor="@color/muted_blue"
+            android:textSize="12sp"
+            android:layout_marginTop="4dp"
+            android:textAlignment="center" />
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- Map Section -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="300dp"
+                app:cardCornerRadius="16dp"
+                app:cardBackgroundColor="#00000000"
+                app:cardElevation="0dp"
+                android:layout_marginBottom="16dp">
+
+                <FrameLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="@drawable/bg_neon_card">
+
+                    <!-- Placeholder for Map Fragment - in real app use SupportMapFragment -->
+                    <fragment
+                        android:id="@+id/map"
+                        android:name="com.google.android.gms.maps.SupportMapFragment"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:layout_margin="2dp" />
+
+                    <!-- Map Legend Overlay -->
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:background="#CC101015"
+                        android:padding="8dp"
+                        android:layout_gravity="top|end"
+                        android:layout_marginTop="12dp"
+                        android:layout_marginEnd="12dp">
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:gravity="center_vertical"
+                            android:layout_marginBottom="4dp">
+                            <View android:layout_width="12dp" android:layout_height="12dp"
+                                android:background="#FF3333" android:layout_marginEnd="8dp" />
+                            <TextView android:layout_width="wrap_content"
+                                android:layout_height="wrap_content" android:text="High Risk"
+                                android:textColor="@color/white" android:textSize="12sp" />
+                        </LinearLayout>
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:gravity="center_vertical"
+                            android:layout_marginBottom="4dp">
+                            <View android:layout_width="12dp" android:layout_height="12dp"
+                                android:background="#FFAA00" android:layout_marginEnd="8dp" />
+                            <TextView android:layout_width="wrap_content"
+                                android:layout_height="wrap_content" android:text="Medium Risk"
+                                android:textColor="@color/white" android:textSize="12sp" />
+                        </LinearLayout>
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:gravity="center_vertical">
+                            <View android:layout_width="12dp" android:layout_height="12dp"
+                                android:background="#33FF33" android:layout_marginEnd="8dp" />
+                            <TextView android:layout_width="wrap_content"
+                                android:layout_height="wrap_content" android:text="Low Risk"
+                                android:textColor="@color/white" android:textSize="12sp" />
+                        </LinearLayout>
+                    </LinearLayout>
+
+                </FrameLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- Live Safety Card -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@drawable/bg_neon_card"
+                android:backgroundTint="#151525"
+                android:padding="16dp"
+                android:layout_marginBottom="16dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="⚠️ Live Area Safety"
+                    android:textColor="@color/white"
+                    android:textStyle="bold"
+                    android:textSize="16sp"
+                    android:layout_marginBottom="8dp" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginBottom="4dp">
+                    <TextView android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" android:text="⚠️ Risk Level: "
+                        android:textColor="#E0E0E0" />
+                    <TextView android:id="@+id/tvRiskLevel" android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" android:text="ANALYZING..."
+                        android:textColor="#FFDB58" android:textStyle="bold" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginBottom="4dp">
+                    <TextView android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" android:text="📍 Reports Nearby: "
+                        android:textColor="#E0E0E0" />
+                    <TextView android:id="@+id/tvReportsCount" android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" android:text="--"
+                        android:textColor="@color/white" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+                    <TextView android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" android:text="🤖 AI Confidence: "
+                        android:textColor="#E0E0E0" />
+                    <TextView android:id="@+id/tvConfidence" android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" android:text="--"
+                        android:textColor="@color/neon_cyan" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Recommendation Card -->
+            <LinearLayout
+                android:id="@+id/cardRecommendation"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@drawable/bg_neon_card"
+                android:backgroundTint="#20FFFFFF"
+                android:padding="16dp"
+                android:layout_marginBottom="24dp">
+
+                <TextView
+                    android:id="@+id/tvRecommendationTitle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Waiting for analysis..."
+                    android:textColor="@color/white"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="4dp" />
+
+                <TextView
+                    android:id="@+id/tvRecommendationBody"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Please wait while we check safety data."
+                    android:textColor="#E0E0E0" />
+            </LinearLayout>
+
+            <!-- Action Button -->
+            <Button
+                android:id="@+id/btnReanalyze"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:text="Re-analyze Area"
+                android:textColor="@color/white"
+                android:textStyle="bold"
+                android:textSize="16sp"
+                style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                app:strokeColor="@color/neon_cyan"
+                app:strokeWidth="2dp"
+                app:cornerRadius="28dp"
+                android:backgroundTint="#10FFFFFF"
+                android:layout_marginBottom="16dp" />
+
+            <!-- Technical Details -->
+            <TextView
+                android:id="@+id/btnViewTechDetails"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="View Technical Details (Optional)"
+                android:textColor="@color/muted_blue"
+                android:textAlignment="center"
+                android:padding="12dp"
+                android:clickable="true"
+                android:focusable="true" />
+
+            <LinearLayout
+                android:id="@+id/layoutTechDetails"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:visibility="gone"
+                android:padding="8dp"
+                android:background="#10FFFFFF">
+
+                <TextView android:id="@+id/tvTechCluster" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:text="Cluster ID: N/A"
+                    android:textColor="#80FFFFFF" />
+                <TextView android:id="@+id/tvTechRadius" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:text="Radius: N/A"
+                    android:textColor="#80FFFFFF" />
+            </LinearLayout>
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>
